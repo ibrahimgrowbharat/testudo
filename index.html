@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testudo · Restaurant &amp; Café, Morbi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f0e4;--bg2:#efe4d0;--ink:#2a2a20;--mut:#6d6753;--olive:#2f3b2b;--terra:#b5532f;--gold:#c9a45c;--card:#fffaf0;--ln:#2a2a2025;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171a14;--bg2:#1e2219;--ink:#f2eadb;--mut:#b2aa94;--card:#22271d;--ln:#f2eadb25}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-weight:300;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;background:#2f3b2bd9;backdrop-filter:blur(10px);color:#f7f0e4}
+nav b{font-family:'Playfair Display',Georgia,serif;letter-spacing:.3em}
+nav a{color:#f7f0e4;text-decoration:none;font-size:.8rem;margin-left:20px;letter-spacing:.1em}nav a:hover{color:var(--gold)}
+.hero{position:relative;min-height:100vh;background:radial-gradient(circle at 70% 40%,#46583f,#2f3b2b 60%,#1b2418);color:#f7f0e4;display:flex;align-items:center;padding:14vh 6vw 8vh;overflow:hidden}
+#c{position:absolute;inset:0;width:100%;height:100%}
+.ht{position:relative;max-width:560px}
+.badge{display:inline-block;padding:6px 16px;border-radius:30px;font-size:.75rem;border:1px solid #f7f0e455;margin-bottom:18px}
+.badge i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#7bd17b;margin-right:8px;animation:pl 1.6s infinite}.badge.cl i{background:#e07a5f;animation:none}
+@keyframes pl{50%{opacity:.3}}
+.hero h1{font-size:clamp(3.4rem,11vw,7rem);line-height:1;letter-spacing:.06em}
+.hero h1 em{display:block;font-size:.3em;font-style:italic;color:var(--gold);letter-spacing:.05em;margin-top:10px}
+.hero p{margin:20px 0 28px;line-height:1.8;color:#e5dcc6}
+.btn{display:inline-block;padding:13px 28px;border-radius:40px;background:var(--terra);color:#fff;text-decoration:none;font-size:.85rem;margin:0 10px 10px 0;transition:.3s;border:0;font-family:inherit;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #b5532f55}.btn.o{background:transparent;border:1px solid currentColor}
+.mq{background:var(--terra);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0}
+.mq div{display:inline-block;animation:mq 28s linear infinite;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.2rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:11vh 6vw}.c{text-align:center}
+.eb{color:var(--terra);letter-spacing:.3em;font-size:.72rem;text-transform:uppercase}
+h2{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0 14px}
+.sub{color:var(--mut);max-width:40rem;line-height:1.8;margin:auto}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center;max-width:1100px;margin:auto}
+.art{aspect-ratio:1;border-radius:200px 200px 20px 20px;background:linear-gradient(160deg,var(--olive),#5b6e50);display:grid;place-items:center;font-size:7rem;box-shadow:0 30px 60px #0003}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
+.feat div{background:var(--card);border:1px solid var(--ln);padding:16px;border-radius:14px;font-size:.85rem}
+.o2{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1100px;margin:34px auto 0}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:26px;text-align:left;transition:.4s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px #0002}
+.card .e{font-size:2rem}.card h3{font-size:1.3rem;margin:8px 0 4px}.card small{color:var(--terra)}.card p{color:var(--mut);font-size:.88rem;margin-top:8px;line-height:1.6}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:28px 0}
+.tabs button{padding:9px 20px;border-radius:30px;border:1px solid var(--ln);background:transparent;color:var(--ink);font:inherit;font-size:.85rem;cursor:pointer}
+.tabs button.on{background:var(--olive);color:#f7f0e4;border-color:var(--olive)}
+.menu{max-width:700px;margin:auto;text-align:left}
+.it{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px dashed var(--ln)}
+.it b{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:1.1rem}.it span{flex:1;border-bottom:1px dotted var(--ln)}.it em{font-style:normal;color:var(--terra)}
+.it b small{display:block;font-family:Poppins,system-ui,sans-serif;font-size:.74rem;color:var(--mut);font-weight:300;margin-top:3px;line-height:1.5}.it{align-items:flex-start}.note{font-size:.75rem;color:var(--mut);text-align:center;margin-top:16px}
+.visit{background:var(--olive);color:#f7f0e4}.visit .sub{color:#d9d0b8}
+.vi{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:900px;margin:30px auto;text-align:left}
+.vi div{border:1px solid #f7f0e233;border-radius:16px;padding:20px;font-size:.9rem;line-height:1.7}.vi b{display:block;color:var(--gold);margin-bottom:4px}
+footer{text-align:center;padding:30px;font-size:.8rem;color:var(--mut)}
+.fl{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;gap:10px}
+.fl a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--terra);color:#fff;text-decoration:none;font-size:1.4rem;box-shadow:0 8px 20px #0004}.fl a+a{background:#25a35a}
+.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:640px){nav a{display:none}}
+</style></head><body>
+<nav><b>TESTUDO</b><div><a href="#about">About</a><a href="#outlets">Outlets</a><a href="#menu">Menu</a><a href="#visit">Visit</a></div></nav>
+
+<header class="hero"><canvas id="c"></canvas>
+<div class="ht"><span class="badge" id="bd"><i></i><span id="bt">Open today</span></span>
+<h1>TESTUDO<em>Restaurant · Café · Tea Garden</em></h1>
+<p>Ten kitchens, one Mediterranean-inspired home. Gujarati, Punjabi, Chinese, South Indian, pizza, chai and shakes, all under one roof on the Rajkot–Morbi Highway.</p>
+<a class="btn" href="#menu">Explore Menu</a><a class="btn o" href="#visit">Find Us</a></div></header>
+
+<div class="mq"><div>Gujarati ✦ Kathiyawadi ✦ Punjabi ✦ Chinese ✦ South Indian ✦ Pizza ✦ Chai ✦ Mocktails ✦ Shakes ✦ Gujarati ✦ Kathiyawadi ✦ Punjabi ✦ Chinese ✦ South Indian ✦ Pizza ✦ Chai ✦ Mocktails ✦ Shakes ✦ </div></div>
+
+<section id="about"><div class="split rv"><div><div class="eb">Our Space</div><h2>Where nature meets comfort</h2>
+<p class="sub" style="margin:0">Wooden and cane seating, warm lights, soft water accents and a leafy tea-garden patio. Come for family dinner, a highway break or late-night chai.</p>
+<div class="feat"><div>🪑 Cane &amp; wood seating</div><div>💧 Indoor water accents</div><div>🌿 Tea-garden patio</div><div>🐢 Signature turtle statue</div></div></div>
+<div class="art">🐢</div></div></section>
+
+<section id="outlets" class="o2"><div class="c rv"><div class="eb">Under One Roof</div><h2>Our kitchens</h2><p class="sub">Pick your favourite counter, or mix them all on one table.</p></div>
+<div class="grid">
+<div class="card rv"><div class="e">🍛</div><h3>Khodiyar Kathiyawadi</h3><small>Taste of Bharuch</small><p>Thalis, sev tamatar and rotla the Kathiyawadi way.</p></div>
+<div class="card rv"><div class="e">🥞</div><h3>Sankalp</h3><small>South Indian</small><p>Crisp dosas, fluffy idlis and filter coffee.</p></div>
+<div class="card rv"><div class="e">🍜</div><h3>Saffron</h3><small>Punjabi &amp; Chinese</small><p>Rich gravies, tandoor and Indo-Chinese favourites.</p></div>
+<div class="card rv"><div class="e">🍕</div><h3>Sam's Pizza</h3><small>Pizza</small><p>Cheesy, hot and made fresh to order.</p></div>
+<div class="card rv"><div class="e">☕</div><h3>Cha Vala</h3><small>Chai &amp; Snacks</small><p>Kadak chai with light bites any time of day.</p></div>
+<div class="card rv"><div class="e">🥤</div><h3>Sodawala</h3><small>Sodas, Mocktails, Shakes</small><p>Cool, fizzy and fruity refreshers.</p></div>
+</div></section>
+
+<section id="menu"><div class="c rv"><div class="eb">Favourites</div><h2>A taste of our menu</h2></div>
+<div class="tabs" id="tb"></div><div class="menu rv" id="mn"></div>
+<p class="note">Chaat, Poutines and Loaded Fries show the restaurant’s real menu. Other tabs are sample items. Taxes as applicable.</p></section>
+
+<section id="visit" class="visit"><div class="c rv"><div class="eb" style="color:var(--gold)">Visit Us</div><h2>Table's ready</h2><p class="sub">Family dinner, quick highway stop or late-night chai, we're waiting.</p></div>
+<div class="vi rv"><div><b>Address</b>Opposite Green Valley School, near Lajai Chowkdi, Rajkot–Morbi Highway, Lajai, Morbi 363641</div><div><b>Hours</b>Daily, about 11:00 AM – 11:30 PM</div><div><b>Call</b>+91 97237 79723</div></div>
+<div class="c"><a class="btn" href="tel:+919723779723">Call Now</a><a class="btn o" href="https://wa.me/919723779723">WhatsApp</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=Testudo+Lajai+Morbi">Directions</a><a class="btn o" href="https://www.instagram.com/testudo_lajai_morbi/">Instagram</a></div></section>
+<footer>© Testudo, Lajai, Morbi · Sample design concept</footer>
+<div class="fl"><a href="tel:+919723779723" aria-label="Call">📞</a><a href="https://wa.me/919723779723" aria-label="WhatsApp">💬</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+var M={"Chaat":[["Aloo Tikki","120"],["Aloo Mutter Chaat","120"],["Bhel Puri","110"],["Chole Bhature","240"],["Chole Tikki","150"],["Dahi Vada","140"],["Dahi Puri","140"],["Delhi Chaat","140"],["Pani Puri","85","6 pcs, suji / atta"],["Pav Bhaji","180"],["Papdi Chaat","120"],["Rajbhog Dahi Vada","160"],["Samosa","85"],["Sev Puri","120"],["Vada Pav","55"],["Cheese Vada Pav","75"],["Peri Peri Fries","210"],["Extra Bhatura","50","1 pc"],["Extra Pav","30","1 pc"]],
+"Poutines":[["Charred Paneer Cream","220","Smoky paneer tikka, tandoori sauce, peppers, fresh mozzarella and cheese sauce"],["Paneer ’n’ Pepper Melt","220","Silky cheese melt with paneer cubes, bell peppers, green chillies and a bold secret sauce"],["Veggie Masala Poutine","195","Fried onions, vegetable gravy, gooey mozzarella and creamy cheese sauce"],["Smokey ’n’ Fiery","195","BBQ sauce, jalapeños, bell peppers, tabasco and garlic butter with mozzarella"],["Dum Spice Melt","195","Regal spice-infused sauce, chopped veggies, fried onions, mint and mozzarella"]],
+"Loaded Fries":[["Mexican Loaded Fries","185","Melted mixed cheese, fresh avocado, coriander and cajun spice"],["Smokey Chipotle Fries","180","Smoky chipotle sauce, melted cheese, corn, onion, tomato and black beans"],["Cheese Chilli Garlic","175","Garlic butter fries with melted cheese, green chillies, jalapeños and chilli flakes"],["Greek Fries","175","Feta, melted cheese, cool tzatziki, lemon juice and oregano"],["BBQ Fries","175","Melted cheese, smoky BBQ sauce, green onions and jalapeños"],["Classic French Fries","100","Golden Originals: lightly seasoned and perfectly crisp"],["Peri Peri Fries","125","Golden Originals: tossed in a bold peri peri spice blend"]],
+"Gujarati":[["Kathiyawadi Thali","380"],["Sev Tamatar","180"],["Ringan no Olo","200"],["Bajra Rotla &amp; Ghee","90"]],
+"Punjabi":[["Paneer Butter Masala","260"],["Dal Tadka","170"],["Butter Naan","50"],["Veg Handi","240"]],
+"Chinese":[["Hakka Noodles","190"],["Veg Manchurian","180"],["Schezwan Fried Rice","200"]],
+"South Indian":[["Masala Dosa","130"],["Idli Sambar","90"],["Mysore Dosa","150"]],
+"Pizza":[["Margherita","180"],["Farmhouse","250"],["Paneer Tikka","270"]],
+"Chai &amp; Drinks":[["Kadak Chai","30"],["Virgin Mojito","120"],["Cold Coffee Shake","130"],["Masala Soda","70"]]};
+var tb=document.getElementById('tb'),mn=document.getElementById('mn');
+function show(k){mn.innerHTML=M[k].map(function(i){return '<div class="it"><b>'+i[0]+(i[2]?'<small>'+i[2]+'</small>':'')+'</b><span></span><em>₹'+i[1]+'</em></div>'}).join('');
+[].forEach.call(tb.children,function(b){b.classList.toggle('on',b.dataset.k===k)})}
+Object.keys(M).forEach(function(k){var b=document.createElement('button');b.innerHTML=k;b.dataset.k=k;b.onclick=function(){show(k)};tb.appendChild(b)});show('Chaat');
+var d=new Date(),m=d.getHours()*60+d.getMinutes(),o=m>=660&&m<=1410,bd=document.getElementById('bd');
+document.getElementById('bt').textContent=o?'Open now · until 11:30 PM':'Opens at 11:00 AM';if(!o)bd.classList.add('cl');
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(e,i){e.style.transitionDelay=(i%3)*.1+'s';io.observe(e)});
+(function(){var cv=document.getElementById('c'),r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+var s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.z=7;
+var g=new THREE.Group();s.add(g);
+var sh=new THREE.Mesh(new THREE.SphereGeometry(1.7,10,6,0,6.283,0,1.57),new THREE.MeshStandardMaterial({color:0xc9a45c,metalness:.7,roughness:.35,flatShading:true}));g.add(sh);
+var ed=new THREE.LineSegments(new THREE.EdgesGeometry(sh.geometry),new THREE.LineBasicMaterial({color:0xf0d9a0}));ed.scale.setScalar(1.01);g.add(ed);
+var base=new THREE.Mesh(new THREE.CylinderGeometry(1.75,1.85,.18,40),new THREE.MeshStandardMaterial({color:0xb5532f,roughness:.6}));base.position.y=-.09;g.add(base);
+g.rotation.x=.35;s.add(new THREE.AmbientLight(0xffffff,.55));var l=new THREE.PointLight(0xffe2a8,2.2,40);l.position.set(4,5,5);s.add(l);
+var n=260,p=new Float32Array(n*3);for(var i=0;i<n*3;i++)p[i]=(Math.random()-.5)*20;
+var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(p,3));
+var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xf0d9a0,size:.04,transparent:true,opacity:.6}));s.add(pts);
+var mx=0,my=0;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function rs(){var w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();g.position.x=w>760?2.6:0;g.position.y=w>760?0:-1.6;g.scale.setScalar(w>760?1:.75)}
+addEventListener('resize',rs);rs();
+function t(k){k*=.001;g.rotation.y=k*.3+mx*.8;g.rotation.x=.35+my*.4;g.position.z=Math.sin(k)*.2;pts.rotation.y=k*.03;r.render(s,cam);requestAnimationFrame(t)}
+requestAnimationFrame(t)})();
+</script></body></html>
